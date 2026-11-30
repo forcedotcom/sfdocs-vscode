@@ -673,7 +673,7 @@
 		"@vscode/test-electron": "^2.0.0",
 		"webpack": "^5.38.1",
 		"webpack-cli": "^4.7.0",
-		"vsce": "1.88.0"
+		"@vscode/vsce": "4.1.1"
 	},
 	"dependencies": {}
 }

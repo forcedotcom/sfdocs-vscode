@@ -316,10 +316,10 @@
 		"unified": "9.2.0",
 		"unist-builder": "2.0.3",
 		"unist-util-visit": "2.0.3",
-		"vsce": "1.88.0",
 		"vscode-nls": "^4.0.0"
 	},
 	"devDependencies": {
+		"@vscode/vsce": "4.1.1",
 		"@types/vscode": "1.45.0",
 		"@types/jest": "26.0.19",
 		"@types/mocha": "8.2.0",
